@@ -1,0 +1,4 @@
+.function changetheme(){
+    background color="orange"
+  document.getElmentById("title").style.display
+}

@@ -1,0 +1,109 @@
+<html>
+    <head>
+        <title> Haunted House</title>
+        <link ref="stylesheet" href="style.css">
+        <style>
+            body {
+
+background: linear-gradient(#15152d, #40345e);
+
+min-height: 100vh;
+
+font-family: Arial;
+
+text-align: center;
+
+color: white;
+
+}
+
+h1 {
+
+color: lavender;
+
+text-shadow: 3px 3px black;
+
+}
+
+#houseArea {
+
+max-width: 450px;
+
+background-color: #302b45;
+
+border: 5px solid purple;
+
+border-radius: 20px;
+
+margin: 25px auto;
+
+padding: 20px;
+
+box-shadow: 0 0 15px purple;
+
+}
+
+#house {
+
+transition: 0.5s;
+
+}
+
+#ghost {
+
+display: none;
+
+}
+
+.controls {
+
+display: flex;
+
+justify-content: center;
+
+flex-wrap: wrap;
+
+gap: 10px;
+
+}
+
+button {
+
+background-color: orange;
+
+color: black;
+
+padding: 12px;
+
+border: none;
+
+border-radius: 8px;
+
+cursor: pointer;
+
+font-weight: bold;
+
+}
+
+button:hover {
+
+background-color: yellow;
+
+}
+        </style>
+    </head>
+    <body>
+        <h1>Haunted House</h1>
+        <div id="house area">
+         <image id="house" src="house.jpg" width="250">
+          <image id="ghost" src="ghost.png" width="100">
+
+          <h2 id="message">Something Mistirous is Hinding inside...!! </h2>  
+        </div>
+        <div class="control">
+            <button onclick="changetheme()">Change Theme</button>
+            <button onclick="showghost()">Show Ghost</button>
+            <button onclick="hideghost()">Hide Ghost</button>
+        </div>
+    </body>
+</html>
