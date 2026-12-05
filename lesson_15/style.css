@@ -1,0 +1,110 @@
+/* Codingal colours, font and the frame of the page. Dark mode later only changes these variables */
+:root {
+    --bg: #ffffff;
+    --tint: #fff6f5;
+    --text: #333333;
+    --muted: #666666;
+    --line: #d8dde6;
+    --orange: #ff5a43;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+}
+
+body {
+    padding-top: 56px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Montserrat', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+.navbar-brand {
+    font-weight: 600;
+}
+
+h1 {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -1px;
+}
+
+.label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.hl {
+    box-shadow: inset 0 -0.25em var(--orange);
+}
+
+.rule {
+    border-top: 1px solid var(--line);
+}
+
+.navbar {
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+}
+
+.navbar-light .navbar-brand,
+.navbar-light .navbar-nav .nav-link,
+.navbar-light .navbar-nav .nav-link:hover {
+    color: var(--text);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.navbar-light .navbar-nav .nav-link.active {
+    color: var(--text);
+    box-shadow: inset 0 -3px var(--orange);
+}
+
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 10px 28px;
+}
+
+.btn-primary {
+    background: var(--orange);
+    border-color: var(--orange);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #e04535;
+    border-color: #e04535;
+}
+
+.btn-outline-primary {
+    border-color: var(--orange);
+    color: var(--orange);
+    background: var(--bg);
+}
+
+.btn-outline-primary:hover {
+    background: #ffedeb;
+    border-color: var(--orange);
+    color: var(--orange);
+}
+
+header {
+    background: var(--tint);
+}
+
+footer {
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+}
