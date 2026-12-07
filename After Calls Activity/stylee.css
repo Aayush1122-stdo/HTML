@@ -6,3 +6,25 @@
     --line: #e0d5cb;
     --brand: #6f4e37;
 }
+.big {
+    font-size: 1.5rem;
+    line-height: 1.5;
+}
+
+.project img {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+.project:hover img {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.project p {
+    color: var(--muted);
+}
+
+.project .label {
+    padding-left: 8px;
+    border-left: 4px solid var(--brand);
+}
