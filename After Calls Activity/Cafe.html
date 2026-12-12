@@ -1,105 +1,211 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Cafe</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="stylee.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Little Bean Cafe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="stylee.css">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', sans-serif; color: #2b2118; background-color: #fcfaf7; padding-top: 70px; }
+    .navbar { background-color: rgba(252, 250, 247, 0.96); box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06); }
+    .navbar-brand { font-weight: 700; font-size: 1.35rem; color: #5c3a21 !important; }
+    .nav-link { font-weight: 600; margin-left: 0.5rem; }
+    .label { text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.78rem; font-weight: 700; color: #8c583a; }
+    .hl { color: #8c583a; border-bottom: 3px solid #e6cbb3; }
+    h1 { font-size: clamp(2.2rem, 4.5vw, 3.4rem); font-weight: 700; line-height: 1.15; }
+    .big { font-size: 1.25rem; line-height: 1.65; }
+    .rule { border-top: 1px solid #e5ddd3; }
+    .hero-img, .story-img { border-radius: 16px; box-shadow: 0 16px 36px rgba(43, 33, 24, 0.12); width: 100%; object-fit: cover; }
+    .hero-img { max-height: 440px; }
+    .story-img { max-height: 280px; }
+    .menu-card { background: #ffffff; border: 1px solid #ece4da; border-radius: 14px; overflow: hidden; height: 100%; box-shadow: 0 6px 20px rgba(43, 33, 24, 0.05); transition: transform 0.2s ease; }
+    .menu-card:hover { transform: translateY(-4px); }
+    .menu-card img { height: 210px; width: 100%; object-fit: cover; }
+    .btn-primary { background-color: #6f4427; border-color: #6f4427; padding: 0.65rem 1.4rem; font-weight: 600; }
+    .btn-primary:hover { background-color: #54321b; border-color: #54321b; }
+    .btn-outline-primary { color: #6f4427; border-color: #6f4427; padding: 0.65rem 1.4rem; font-weight: 600; }
+    .btn-outline-primary:hover { background-color: #6f4427; border-color: #6f4427; color: #fff; }
+    footer { background-color: #f3ece2; color: #5c4d40; font-size: 0.9rem; }
+  </style>
 </head>
 <body>
-    <nav id="nav" class="navbar navbar-expand-lg navbar-light fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="#home">Little Bean Cafe</a>
-            <button class="navbar-toggler" data-toggle="collapse" data-target="#links" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="links">
-                <ul class="navbar-nav ml-auto align-items-lg-center">
-                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#story">Our story</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#order">Order</a></li>
-                </ul>
-            </div>
+
+  <nav id="nav" class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">Little Bean Cafe</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#links" aria-controls="links" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="links">
+        <ul class="navbar-nav ml-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#story">Our story</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#order">Order</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="py-5">
+    <div class="container py-lg-4">
+      <div class="row align-items-center">
+        <div class="col-lg-7 mb-4 mb-lg-0">
+          <p id="greeting" class="label mb-2">Welcome to Little Bean Cafe</p>
+          <h1 class="mb-4">Fresh coffee, warm snacks and a <span class="hl">seat for you</span></h1>
+          <p class="lead mb-4">Mia and Leo run a small neighbourhood cafe. Read our story, pick something from the menu and send us your order. (A pretend cafe, built by a student.)</p>
+          <a class="btn btn-primary mr-2 mb-2" href="#menu">See the menu</a>
+          <a class="btn btn-outline-primary mb-2" href="#order">Order now</a>
         </div>
-    </nav>
-    <header id="home">
-        <div class="container pt-5">
-            <div class="row align-items-end">
-                <div class="col-lg-7 mb-5 pb-lg-5">
-                    <p id="greeting" class="label">Welcome to Little Bean Cafe</p>
-                    <h1 class="mb-4">Fresh coffee, warm snacks and a <span class="hl">seat for you</span></h1>
-                    <p class="lead mb-4">Mia and Leo run a small neighbourhood cafe. Read our story, pick something from the
-                        menu and send us your order. (A pretend cafe, built by a student.)</p>
-                    <a class="btn btn-primary mr-2 mb-2" href="#menu">See the menu</a><a
-                        class="btn btn-outline-primary mb-2" href="#order">Order now</a>
-                </div>
-                <div class="col-lg-5">
-                    <img src="cafe.webp" class="img-fluid"
-                        alt="Inside a bright cafe with a marble counter, wooden stools and a round table">
-                </div>
-            </div>
+        <div class="col-lg-5">
+          <img src="cafe.webp" class="img-fluid hero-img" alt="Inside a bright cafe with a marble counter, wooden stools and a round table">
         </div>
-    </header>
-    <section id="about" class="py-5">
-        <div class="container">
-            <div class="row rule pt-4">
-                <div class="col-md-3 mb-3">
-                    <p class="label">About</p>
-                </div>
-                <div class="col-md-9">
-                    <p class="big">We make small, friendly drinks and snacks for people who need a quiet minute. Everything
-                        is made fresh each morning and served with a smile.</p>
-                    <div class="row mt-4">
-                        <div class="col-md-6 mb-3">
-                            <p class="label mb-1">Our vision</p>
-                            <p class="mb-0">A cafe where every visit feels like a small break, and where anyone can find a
-                                drink they like in under a minute.</p>
-                        </div>
-                        <div class="col-md-6 mb-3">
-                            <p class="label mb-1">Our promise</p>
-                            <p class="mb-0">Fresh every morning, clear prices in US dollars, and an order page that is easy
-                                for everyone to use.</p>
-                        </div>
-                    </div>
-                    <p class="mt-2"><span class="label">Fun fact</span><br>Our cold brew steeps for twelve hours, so we
-                        start it the evening before.</p>
-                </div>
-            </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row rule pt-4">
+        <div class="col-md-3 mb-3">
+          <p class="label">About</p>
         </div>
-    </section>
-    <section id="menu" class="py-5">
-        <div class="container">
-            <div class="row rule pt-4">
-                <div class="col-md-3 mb-3">
-                    <p class="label">Menu</p>
-                </div>
-                <div class="col-md-9">
-                    <h2 class="mb-2">What we serve</h2>
-                    <p class="mb-4">All prices are in US dollars (USD $).</p>
-                    <div class="col-md-6 mb-5 project hot">
-                        <img src="cappuccino.jpg" class="img-fluid mb-3"
-                            alt="A white cup of cappuccino with a light foam pattern on a saucer with a spoon" loading="lazy">
-                        <p class="label mb-1">Hot &middot; USD $3.50</p>
-                        <h5>Cappuccino</h5>
-                        <p>One shot of espresso, hot milk and a thick cap of foam. A classic for slow mornings.</p>
-                        <img src="tea.webp" class="img-fluid mb-3"
-                            alt="A white cup of tea with a light foam pattern on a saucer with a spoon" loading="lazy">
-                        <p class="label mb-1">Hot &middot; USD $5.00</p>
-                        <h5>Tea</h5>
-                        <p>Tea is a beverage made by steeping leaves of Camellia sinensis in hot water; black, green, oolong, white, and pu-erh are
-                        the main true-tea categories.</p>
-                    </div>
-                </div>
+        <div class="col-md-9">
+          <p class="big">We make small, friendly drinks and snacks for people who need a quiet minute. Everything is made fresh each morning and served with a smile.</p>
+          <div class="row mt-4">
+            <div class="col-md-6 mb-3">
+              <p class="label mb-1">Our vision</p>
+              <p class="mb-0">A cafe where every visit feels like a small break, and where anyone can find a drink they like in under a minute.</p>
             </div>
+            <div class="col-md-6 mb-3">
+              <p class="label mb-1">Our promise</p>
+              <p class="mb-0">Fresh every morning, clear prices in US dollars, and an order page that is easy for everyone to use.</p>
+            </div>
+          </div>
+          <p class="mt-3 mb-0"><span class="label">Fun fact</span><br>Our cold brew steeps for twelve hours, so we start it the evening before.</p>
         </div>
-    </section>
-    <footer class="py-4 text-center">&copy; <span id="year"></span> Little Bean Cafe. A pretend cafe built with HTML, CSS, Bootstrap and JavaScript.
-    </footer>
-   
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="py-5">
+    <div class="container">
+      <div class="row rule pt-4">
+        <div class="col-md-3 mb-3">
+          <p class="label">Our story</p>
+        </div>
+        <div class="col-md-9">
+          <div class="row align-items-center">
+            <div class="col-lg-7 mb-3 mb-lg-0">
+              <h2 class="mb-3">Started over a shared pot of pour-over</h2>
+              <p class="mb-0">Mia and Leo opened Little Bean Cafe with one espresso machine, a small pastry oven, and a goal to keep mornings unhurried. Every recipe is tested batch by batch so regulars always get a familiar cup.</p>
+            </div>
+            <!-- NEW STORY IMAGE -->
+            <div class="col-lg-5">
+              <img src="story.jpg" class="img-fluid story-img" alt="Barista pouring hot water over fresh coffee grounds in a pour-over dripper" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="py-5">
+    <div class="container">
+      <div class="row rule pt-4">
+        <div class="col-md-3 mb-3">
+          <p class="label">Menu</p>
+        </div>
+        <div class="col-md-9">
+          <h2 class="mb-2">What we serve</h2>
+          <p class="mb-4">All prices are in US dollars (USD $).</p>
+          <div class="row">
+            <div class="col-md-6 mb-4">
+              <div class="menu-card">
+                <img src="cappuccino.jpg" alt="A white cup of cappuccino with a light foam pattern on a saucer with a spoon" loading="lazy">
+                <div class="p-4">
+                  <p class="label mb-1">Hot &middot; USD $3.50</p>
+                  <h5 class="font-weight-bold">Cappuccino</h5>
+                  <p class="mb-0">One shot of espresso, hot milk and a thick cap of foam. A classic for slow mornings.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 mb-4">
+              <div class="menu-card">
+                <img src="tea.webp" alt="A white cup of tea with a light foam pattern on a saucer with a spoon" loading="lazy">
+                <div class="p-4">
+                  <p class="label mb-1">Hot &middot; USD $5.00</p>
+                  <h5 class="font-weight-bold">Tea</h5>
+                  <p class="mb-0">Tea is a beverage made by steeping leaves of Camellia sinensis in hot water; black, green, oolong, white, and pu-erh are the main true-tea categories.</p>
+                </div>
+              </div>
+            </div>
+            <!-- NEW MENU ITEM 3 -->
+            <div class="col-md-6 mb-4">
+              <div class="menu-card">
+                <img src="cold drew.jpg" alt="A tall glass of iced cold brew coffee with ice cubes and a splash of milk" loading="lazy">
+                <div class="p-4">
+                  <p class="label mb-1">Cold &middot; USD $4.25</p>
+                  <h5 class="font-weight-bold">Iced Cold Brew</h5>
+                  <p class="mb-0">Steeped for twelve hours for a smooth, chocolatey finish without bitterness. Served over ice.</p>
+                </div>
+              </div>
+            </div>
+            <!-- NEW MENU ITEM 4 -->
+            <div class="col-md-6 mb-4">
+              <div class="menu-card">
+                <img src="croissant.jpg" alt="A golden, flaky butter croissant on a small ceramic plate" loading="lazy">
+                <div class="p-4">
+                  <p class="label mb-1">Snack &middot; USD $3.00</p>
+                  <h5 class="font-weight-bold">Butter Croissant</h5>
+                  <p class="mb-0">Baked fresh every morning with flaky, golden layers. Pairs perfectly with any hot drink.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="order" class="py-5">
+    <div class="container">
+      <div class="row rule pt-4">
+        <div class="col-md-3 mb-3">
+          <p class="label">Order</p>
+        </div>
+        <div class="col-md-9">
+          <h2 class="mb-3">Place a quick order</h2>
+          <form onsubmit="event.preventDefault(); document.getElementById('order-msg').textContent = 'Order received! Mia and Leo are getting your order ready.';">
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="customer-name">Your name</label>
+                <input type="text" id="customer-name" class="form-control" placeholder="Alex" required>
+              </div>
+              <div class="form-group col-md-6">
+                <label for="drink-choice">Item</label>
+                <select id="drink-choice" class="form-control">
+                    <option value="Cappuccino">Cappuccino - USD $3.50</option>
+                    <option value="Tea">Tea - USD $5.00</option>
+                    <option value="Iced Cold Brew">Iced Cold Brew - USD $4.25</option>
+                    <option value="Butter Croissant">Butter Croissant - USD $3.00</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="special-requests">Special requests</label>
+              <textarea id="special-requests" class="form-control" rows="3" placeholder="Extra foam, no sugar, etc."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Place Order</button>
+          </form>
+          <p id="order-msg" class="mt-3"></p>
+        </div>
+      </div>
+    </div>
+  </section>
 </body>
 </html>
