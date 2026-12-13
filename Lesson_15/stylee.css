@@ -104,6 +104,10 @@ header {
     background: var(--tint);
 }
 
+.navbar-light .navbar-nav .nav-link.active {
+    color: var(--text);
+    box-shadow: inset 0 -3px var(--orange);
+}
 footer {
     border-top: 1px solid var(--line);
     color: var(--muted);
@@ -133,7 +137,6 @@ footer {
     border-left: 4px solid var(--orange);
 }
 
-/* journey timeline */
 .timeline li {
     padding: 0 0 24px 24px;
     border-left: 4px solid var(--orange);

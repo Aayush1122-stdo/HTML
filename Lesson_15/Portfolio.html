@@ -12,7 +12,7 @@
 
 <body data-spy="scroll" data-target="#nav" data-offset="90">
 
-    <!-- navbar. theme button -->
+   
     <nav id="nav" class="navbar navbar-expand-lg navbar-light fixed-top">
         <div class="container">
             <a class="navbar-brand" href="#home">Cody</a>
@@ -32,7 +32,7 @@
     </nav>
 
     <main>
-        <!-- hero with a picture of you. the greeting line is set by script.js -->
+   
         <header id="home">
             <div class="container pt-5">
                 <div class="row align-items-end">
@@ -53,7 +53,7 @@
             </div>
         </header>
 
-        <!-- about -->
+      
         <section id="about" class="py-5">
             <div class="container">
                 <div class="row rule pt-4">
@@ -70,50 +70,54 @@
                 </div>
             </div>
         </section>
-
-        <!-- learning journey -->
-        <section id="journey" class="py-5">
-            <div class="container">
-                <div class="row rule pt-4">
-                    <div class="col-md-3 mb-3">
-                        <p class="label">Journey</p>
-                    </div>
-                    <div class="col-md-9">
-                        <h2 class="mb-4">How I got here</h2>
-                        <ol class="timeline list-unstyled">
-                            <li>
-                                <p class="label mb-1">Step 1</p>
-                                <h5>Scratch</h5>
-                                <p>Snapped blocks together to make my own Pacman game.</p>
-                            </li>
-                            <li>
-                                <p class="label mb-1">Step 2</p>
-                                <h5>App Inventor</h5>
-                                <p>Built a phone app with Sign Up and Log In screens.</p>
-                            </li>
-                            <li>
-                                <p class="label mb-1">Step 3</p>
-                                <h5>HTML and CSS</h5>
-                                <p>Built web pages with headings, colours and a Bootstrap slideshow.</p>
-                            </li>
-                            <li>
-                                <p class="label mb-1">Step 4</p>
-                                <h5>JavaScript</h5>
-                                <p>Made pages react to clicks, like my To-Do List. My filter showed nothing until I
-                                    spotted one misspelled class name.</p>
-                            </li>
-                        </ol>
-                    </div>
+      <section id="journey" class="py-5">
+        <div class="container">
+            <div class="row rule pt-4">
+                <div class="col-md-3 mb-3">
+                    <p class="label">Journey</p>
+                  <div class="col-md-9">
+                    <h2 class="mb-4"> How I got here</h2>
+                    <ol class="timeline list-unlisted">
+                        <li class="timeline-item">
+                            <p class="lable mb-1"> Step 1</p>
+                            <lable class="mb-1"> Scratch</lable>
+                            <p> I started with Scratch, learning to make packman game. </p>
+                        </li> 
+                        <li class="timeline-item">
+                            <p class="lable mb-1"> Step 2</p>
+                            <lable class="mb-1"> App Inventor</lable>
+                            <p> I moved to App Inventor, where I learned to build mobile apps. </p>
+                        </li>
+                        <li class="timeline-item">
+                            <p class="lable mb-1"> Step 3</p>
+                            <lable class="mb-1"> HTML/CSS</lable>
+                            <p> I learned HTML and CSS to make my pages look better. </p>
+                        </li>
+                        <li class="timeline-item">
+                            <p class="lable mb-1"> Step 4</p>
+                            <lable class="mb-1"> JavaScript</lable>
+                            <p> I learned JavaScript to make my pages more interactive. </p>
+                        </li>
+                    </ol>
                 </div>
-            </div>
-        </section>
-
-        <!-- project cards. the filter buttons and the Details buttons -->
+            </div>  
+        </div>
+      </div>  
+    </section>
+       
         <section id="projects" class="py-5">
             <div class="container">
                 <div class="row rule pt-4">
                     <div class="col-md-3 mb-3">
                         <p class="label">Projects</p>
+                        <div id="filters" class="mb-4">
+                            <button class="active" onclick="filterProjects('all', this)">All</button>
+                            <button onclick="filterProjects('scratch', this)">Scratch</button>
+                            <button onclick="filterProjects('appinventor', this)">App Inventor</button>
+                            <button onclick="filterProjects('web', this)">Web</button>
+                        </div>
+                        
+                        <div id="grid" class="row filter-all">
                     </div>
                     <div class="col-md-9">
                         <h2 class="mb-4">Things I have built</h2>
@@ -163,7 +167,7 @@
 
     </main>
 
-    <!-- footer -->
+   
     <footer class="py-4 text-center">&copy; <span id="year"></span> Cody. Built with HTML, CSS, Bootstrap and
         JavaScript.</footer>
 
