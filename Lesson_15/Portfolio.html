@@ -26,6 +26,7 @@
                     <li class="nav-item"><a class="nav-link" href="#journey">Journey</a></li>
                     <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item"><button id="themeBtn" class="theme-btn ml-lg-3">Dark</button></li>
                 </ul>
             </div>
         </div>
@@ -38,7 +39,7 @@
                 <div class="row align-items-end">
                     <div class="col-lg-7 mb-5 pb-lg-5">
                         <p id="greeting" class="label">Welcome to my portfolio</p>
-                        <h1 class="mb-4">I am Cody. I build games, apps and sites that fix <span class="hl">real
+                        <h1 class="mb-4">I am Aayush. I build games, apps and sites that fix <span class="hl">real
                                 problems</span></h1>
                         <p class="lead mb-4">Student developer in Class 8. I started with Scratch blocks and now write
                             JavaScript. Right now I am building a recipe page.</p>
@@ -47,7 +48,7 @@
                     </div>
                     <div class="col-lg-5">
                         <img src="portrait.png" class="img-fluid"
-                            alt="Illustration of Cody, a smiling student with glasses and curly hair, in front of a purple shape">
+                            alt="Illustration of Aayush, a smiling student with glasses and curly hair, in front of a purple shape">
                     </div>
                 </div>
             </div>
@@ -103,25 +104,24 @@
             </div>  
         </div>
       </div>  
-    </section>
-       
+    </section>    
         <section id="projects" class="py-5">
             <div class="container">
                 <div class="row rule pt-4">
                     <div class="col-md-3 mb-3">
                         <p class="label">Projects</p>
-                        <div id="filters" class="mb-4">
-                            <button class="active" onclick="filterProjects('all', this)">All</button>
-                            <button onclick="filterProjects('scratch', this)">Scratch</button>
-                            <button onclick="filterProjects('appinventor', this)">App Inventor</button>
-                            <button onclick="filterProjects('web', this)">Web</button>
-                        </div>
-                        
-                        <div id="grid" class="row filter-all">
-                    </div>
                     <div class="col-md-9">
                         <h2 class="mb-4">Things I have built</h2>
                         <div class="row">
+                            <div id="filters" class="mb-4">
+                                <button class="active" onclick="filterProjects('all', this)">All</button>
+                                <button onclick="filterProjects('scratch', this)">Scratch</button>
+                                <button onclick="filterProjects('appinventor', this)">App Inventor</button>
+                                <button onclick="filterProjects('web', this)">Web</button>
+                            </div>
+                            
+                            <div id="grid" class="row filter-all">
+                                
                             <div class="col-md-6 mb-5 project scratch">
                                 <img src="pacman.jpg" class="img-fluid mb-3"
                                     alt="Pacman game in Scratch: Pacman, pills and three ghosts, with the blocks that change the score and lives"
@@ -158,18 +158,51 @@
                                 <h5>To-Do List App</h5>
                                 <p>Problem: I forgot my homework tasks. Fix: a list where I type a task, press Add, and
                                     press Delete when it is done. Result: I finish my list every evening.</p>
+                                    <button class="link-btn" data-toogle="modal" data-target="#modal" onclick="showDetail(this)" data-desc=" Made with HTML and JavaScript. A form sumit event add the task, prevent default stops page reloading.">
+                                        View Details
+                                    </button>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-        </section>
+              </div>
+           </div>
+        </div>
+    </section>
 
-    </main>
+ </main>
 
    
     <footer class="py-4 text-center">&copy; <span id="year"></span> Cody. Built with HTML, CSS, Bootstrap and
         JavaScript.</footer>
+        <!-- modal, filled by script.js -->
+        
+        <div class="modal fade" id="modal" tabindex="-1" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+        
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content">
+        
+                    <div class="modal-header">
+        
+                        <h5 class="modal-title" id="modalTitle"></h5>
+        
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                                aria-hidden="true">&times;</span></button>
+        
+                    </div>
+        
+                    <div class="modal-body">
+        
+                        <img id="modalImg" class="img-fluid mb-3" alt="">
+        
+                        <p id="modalDesc" class="mb-0"></p>
+        
+                    </div>
+        
+                </div>
+            </div>
+        
+        </div>
 
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
