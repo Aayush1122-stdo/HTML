@@ -141,3 +141,77 @@
     margin: 0;
     color: var(--muted);
 }
+/* =========================
+   DARK THEME
+========================= */
+
+body.dark-theme {
+    background-color: #121212;
+    color: #eeeeee;
+    transition: 0.3s;
+}
+
+/* Navbar */
+body.dark-theme .navbar {
+    background-color: #1e1e1e !important;
+}
+
+body.dark-theme .navbar-brand,
+body.dark-theme .nav-link {
+    color: #ffffff !important;
+}
+
+body.dark-theme .navbar-toggler {
+    background-color: #ffffff;
+}
+
+/* Sections */
+body.dark-theme section,
+body.dark-theme header {
+    background-color: #121212;
+    color: #eeeeee;
+}
+
+/* Headings and paragraphs */
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h5,
+body.dark-theme p,
+body.dark-theme label {
+    color: #eeeeee;
+}
+
+/* Menu cards */
+body.dark-theme .menu-card {
+    background-color: #242424;
+    color: #ffffff;
+    border: 1px solid #444;
+}
+
+body.dark-theme .menu-card p,
+body.dark-theme .menu-card h5 {
+    color: #ffffff;
+}
+
+/* Form */
+body.dark-theme .form-control {
+    background-color: #242424;
+    color: white;
+    border: 1px solid #555;
+}
+
+body.dark-theme .form-control::placeholder {
+    color: #aaaaaa;
+}
+
+/* Theme button */
+#themeToggle {
+    min-width: 75px;
+    border-radius: 20px;
+}
+
+body.dark-theme #themeToggle {
+    background-color: #ffffff;
+    color: #121212;
+    border-color: #ffffff;
+}
